@@ -1,21 +1,51 @@
-body {
-    font-family : monospace ;
-    font-size : 100% ;
-    background-color : white ;
-    color : #111 ;
-    width : 80% ;
-    min-width : 400px ;
-    min-height : 200px ;
-    padding : 1em ;
-    margin : 5% 10% ;
-    border : thin solid gray ;
-    border-radius : 5px ;
-    display : block ;
+@import url('https://fonts.cdnfonts.com/css/cyberthrone');
+@import url('https://fonts.cdnfonts.com/css/justov-fanmade');
+html {
+    height: 100% ;
+    background: #300350 ;
+    color: #f62e97;
 }
 
-a:link    { color : blue ; text-decoration : none ;      }
-a:hover   { color : blue ; text-decoration : underline ; }
-a:visited { color : blue ;                               }
+a {
+    text-decoration: underline !important;
+}
+
+body {
+    font-family : Arial ;
+    #font-size : 100% ;
+    background-color : #300350 ;
+    color : #f62e97 ;
+    height: 100% ;
+    #width : 80% ;
+    #min-width : 400px ;
+    #min-height : 200px ;
+    padding : 1em ;
+    margin : 5% 10% ;
+    #border : thin solid gray ;
+    #border-radius : 5px ;
+    #display : block ;
+}
+
+a:link    { color : #01CDFE ; text-decoration : none ;      }
+a:hover   { color : #f9ac53 ; text-decoration : underline ; }
+a:visited { color : #f62e97 ;   }
+
+h1 { 
+    font-family: 'Cyberthrone', sans-serif;
+    font-size: 5rem;
+    text-shadow: .25rem .25rem .25rem #153cb4;
+}
+
+
+h2, h3 {
+  padding: 1rem;
+  background: #f62e97;
+  border-radius: .25em;
+  font-family: 'Justov', sans-serif;
+  font-size: 2rem;
+  text-shadow: .25rem .075rem .25rem #153cb4;
+  box-shadow: .25rem .25rem .25rem #153cb4;
+}
 
 h1 a { color : inherit !important }
 h2 a { color : inherit !important }
@@ -23,6 +53,15 @@ h3 a { color : inherit !important }
 h4 a { color : inherit !important }
 h5 a { color : inherit !important }
 h6 a { color : inherit !important }
+
+header nav ul {
+    list-style-type: none;
+    display: flex;
+	flex: 1;
+	flex-direction: row;
+	gap: 1rem;
+	height: 100%;
+}
 
 pre {
     margin : 2em 1em 2em 4em ;
@@ -36,3 +75,71 @@ pre {
     margin-bottom : 1em ;
     margin-top : 1em ;
 }
+
+main article {
+    padding: 1rem ;
+    text-align: left;
+    flex: 1 100%;
+    color: white;
+	background: #94167f;
+	border-radius: 1em; 
+	justify-content: center;
+	align-content: center;
+	box-shadow: 0  1em 3em #153cb4;
+}
+
+main article section {
+    color: white ;
+}
+
+main article section a:link {
+    color: #f62e97 ;
+}
+
+main article section a:visited {
+    color: #01CDFE ;
+}
+
+main footer {
+	text-align: left; 
+	padding-left: 2.5rem;
+}
+
+@media all and (min-width: 40rem) {
+  .wrapper { 
+    display: flex;
+	  flex-direction: column; 
+	  justify-content: center;
+	  align-content: center;
+  }
+  
+  /* Inside of wrapper */
+  header {
+    order: 1;
+    text-align: center;
+  }
+  
+  header nav {
+    order: 2;
+    justify-content: center;
+  }
+  
+  body main {
+    order: 3; 
+    display: flex;
+    flex-direction: row;
+  }
+  
+  footer {
+    order: 4; 
+  }
+}
+
+/* CSS HEX 
+--slate-gray: #6b717eff;
+--light-gray: #d1d5deff;
+--flame: #d36135ff;
+--dark-sienna: #481620ff;
+--rosso-corsa: #d00000ff;
+*/
+
