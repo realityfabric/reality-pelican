@@ -58,12 +58,12 @@ pre {
 }
 
 #menu li {
-display : inline ;
+  display : inline ;
 }
 
 #post-list {
-margin-bottom : 1em ;
-margin-top : 1em ;
+  margin-bottom : 1em ;
+  margin-top : 1em ;
 }
 
 main article {
