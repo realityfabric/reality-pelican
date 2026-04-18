@@ -1,10 +1,6 @@
 @import url('https://fonts.cdnfonts.com/css/cyberthrone');
 @import url('https://fonts.cdnfonts.com/css/justov-fanmade');
 
-a {
-  text-decoration: underline !important;
-}
-
 body {
   background-color : #300350 ;
   color: #f62e97;
@@ -14,9 +10,15 @@ body {
   padding : 1em ;
 }
 
-a:link    { color : #01CDFE ; text-decoration : none ;      }
-a:hover   { color : #f9ac53 ; text-decoration : underline ; }
-a:visited { color : #f62e97 ;   }
+a:link    {
+  color : #01CDFE ;
+}
+a:hover   {
+  color : #f9ac53 ;
+}
+a:visited {
+  color : #f62e97 ;
+}
 
 h1 {
   font-family: 'Cyberthrone', sans-serif;
@@ -122,3 +124,4 @@ main footer {
     order: 4;
   }
 }
+
