@@ -23,6 +23,7 @@ h1 {
 }
 
 h2, h3 {
+  color: #ffffff ;
   padding: 1rem;
   background: #f62e97;
   border-radius: .25em;
