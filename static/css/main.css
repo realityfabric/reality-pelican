@@ -1,32 +1,27 @@
 @import url('https://fonts.cdnfonts.com/css/cyberthrone');
 @import url('https://fonts.cdnfonts.com/css/justov-fanmade');
-html {
-    height: 100% ;
-    background: #300350 ;
-    color: #f62e97;
-}
 
 a {
-    text-decoration: underline !important;
+  text-decoration: underline !important;
 }
 
 body {
-    font-family : Arial ;
-    background-color : #300350 ;
-    color : #f62e97 ;
-    height: 100% ;
-    padding : 1em ;
-    margin : 5% 10% ;
+  background-color : #300350 ;
+  color: #f62e97;
+  font-family : Arial ;
+  height: 100% ;
+  margin : 5% 10% ;
+  padding : 1em ;
 }
 
 a:link    { color : #01CDFE ; text-decoration : none ;      }
 a:hover   { color : #f9ac53 ; text-decoration : underline ; }
 a:visited { color : #f62e97 ;   }
 
-h1 { 
-    font-family: 'Cyberthrone', sans-serif;
-    font-size: 5rem;
-    text-shadow: .25rem .25rem .25rem #153cb4;
+h1 {
+  font-family: 'Cyberthrone', sans-serif;
+  font-size: 5rem;
+  text-shadow: .25rem .25rem .25rem #153cb4;
 }
 
 
@@ -48,83 +43,82 @@ h5 a { color : inherit !important }
 h6 a { color : inherit !important }
 
 header nav ul {
-    list-style-type: none;
-    display: flex;
-	flex: 1;
-	flex-direction: row;
-	gap: 1rem;
-	height: 100%;
+  list-style-type: none;
+  display: flex;
+  flex: 1;
+  flex-direction: row;
+  gap: 1rem;
+  height: 100%;
 }
 
 pre {
-    margin : 2em 1em 2em 4em ;
+  margin : 2em 1em 2em 4em ;
 }
 
 #menu li {
-    display : inline ;
+display : inline ;
 }
 
 #post-list {
-    margin-bottom : 1em ;
-    margin-top : 1em ;
+margin-bottom : 1em ;
+margin-top : 1em ;
 }
 
 main article {
-    padding: 1rem ;
-    text-align: left;
-    flex: 1 100%;
-    color: white;
-	background: #94167f;
-	border-radius: 1em; 
-	justify-content: center;
-	align-content: center;
-	box-shadow: 0  1em 3em #153cb4;
+  padding: 1rem ;
+  text-align: left;
+  flex: 1 100%;
+  color: white;
+  background: #94167f;
+  border-radius: 1em;
+  justify-content: center;
+  align-content: center;
+  box-shadow: 0  1em 3em #153cb4;
 }
 
 main article section {
-    color: white ;
+  color: white ;
 }
 
 main article section a:link {
-    color: #f62e97 ;
+  color: #f62e97 ;
 }
 
 main article section a:visited {
-    color: #01CDFE ;
+  color: #01CDFE ;
 }
 
 main footer {
-	text-align: left; 
-	padding-left: 2.5rem;
+  text-align: left;
+  padding-left: 2.5rem;
 }
 
 @media all and (min-width: 40rem) {
-  .wrapper { 
+  .wrapper {
     display: flex;
-	  flex-direction: column; 
-	  justify-content: center;
-	  align-content: center;
+    flex-direction: column;
+    justify-content: center;
+    align-content: center;
   }
-  
+
   /* Inside of wrapper */
   header {
     order: 1;
     text-align: center;
   }
-  
+
   header nav {
     order: 2;
     justify-content: center;
   }
-  
+
   body main {
-    order: 3; 
+    order: 3;
     display: flex;
     flex-direction: row;
   }
-  
+
   footer {
-    order: 4; 
+    order: 4;
   }
 }
-
