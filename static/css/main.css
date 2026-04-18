@@ -13,11 +13,11 @@ body {
 a:link    {
   color : #01CDFE ;
 }
-a:hover   {
-  color : #f9ac53 ;
-}
 a:visited {
   color : #f62e97 ;
+}
+a:hover   {
+  color : #f9ac53 ;
 }
 
 h1 {
@@ -58,12 +58,12 @@ pre {
 }
 
 #menu li {
-  display : inline ;
+display : inline ;
 }
 
 #post-list {
-  margin-bottom : 1em ;
-  margin-top : 1em ;
+margin-bottom : 1em ;
+margin-top : 1em ;
 }
 
 main article {
@@ -124,4 +124,3 @@ main footer {
     order: 4;
   }
 }
-
