@@ -10,22 +10,17 @@ body {
   padding : 1em ;
 }
 
-a:link    {
-  color : #01CDFE ;
-}
-a:visited {
-  color : #f62e97 ;
-}
-a:hover   {
-  color : #f9ac53 ;
-}
+a:link       { color: #01CDFE ; }
+a:visited    { color: #f62e97 ; }
+a:hover      { color: #f9ac53 ; }
+h2 a:visited { color: #ffffff ; }
+h2 a:hover   { color: #f9ac53 ; }
 
 h1 {
   font-family: 'Cyberthrone', sans-serif;
   font-size: 5rem;
   text-shadow: .25rem .25rem .25rem #153cb4;
 }
-
 
 h2, h3 {
   padding: 1rem;
@@ -65,14 +60,6 @@ main article {
 
 main article section {
   color: white ;
-}
-
-main article section a:link {
-  color: #f62e97 ;
-}
-
-main article section a:visited {
-  color: #01CDFE ;
 }
 
 main footer {
