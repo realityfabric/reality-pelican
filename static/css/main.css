@@ -12,18 +12,11 @@ a {
 
 body {
     font-family : Arial ;
-    #font-size : 100% ;
     background-color : #300350 ;
     color : #f62e97 ;
     height: 100% ;
-    #width : 80% ;
-    #min-width : 400px ;
-    #min-height : 200px ;
     padding : 1em ;
     margin : 5% 10% ;
-    #border : thin solid gray ;
-    #border-radius : 5px ;
-    #display : block ;
 }
 
 a:link    { color : #01CDFE ; text-decoration : none ;      }
@@ -134,12 +127,4 @@ main footer {
     order: 4; 
   }
 }
-
-/* CSS HEX 
---slate-gray: #6b717eff;
---light-gray: #d1d5deff;
---flame: #d36135ff;
---dark-sienna: #481620ff;
---rosso-corsa: #d00000ff;
-*/
 
